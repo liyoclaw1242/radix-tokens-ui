@@ -1,0 +1,12 @@
+@layer tokens {
+  :root {
+    --tooltip-bg: var(--color-bg-inverse);
+    --tooltip-text: var(--color-text-inverse);
+    --tooltip-font: var(--font-size-sm);
+    --tooltip-radius: var(--radius-sm);
+    --tooltip-px: var(--spacing-2);
+    --tooltip-py: var(--spacing-1);
+    --tooltip-shadow: var(--shadow-md);
+    --tooltip-arrow-fill: var(--color-bg-inverse);
+  }
+}

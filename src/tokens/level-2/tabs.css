@@ -1,0 +1,18 @@
+@layer tokens {
+  :root {
+    --tabs-list-border: var(--color-border-subtle);
+
+    --tabs-trigger-text-default: var(--color-text-secondary);
+    --tabs-trigger-text-active: var(--color-fn-brand);
+    --tabs-trigger-text-hover: var(--color-text-primary);
+    --tabs-trigger-indicator: var(--color-fn-brand);
+    --tabs-trigger-font: var(--font-size-base);
+    --tabs-trigger-font-weight: var(--font-weight-medium);
+    --tabs-trigger-px: var(--spacing-4);
+    --tabs-trigger-py: var(--spacing-2);
+
+    --tabs-content-padding: var(--spacing-4);
+
+    --tabs-transition: var(--transition-fast);
+  }
+}

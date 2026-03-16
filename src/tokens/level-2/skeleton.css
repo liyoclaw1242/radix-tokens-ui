@@ -1,0 +1,7 @@
+@layer tokens {
+  :root {
+    --skeleton-bg: var(--color-neutral-2);
+    --skeleton-bg-highlight: var(--color-neutral-3);
+    --skeleton-radius: var(--radius-md);
+  }
+}

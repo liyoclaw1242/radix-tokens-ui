@@ -1,0 +1,117 @@
+@layer components {
+  .base {
+    display: flex;
+    gap: var(--alert-gap);
+    padding: var(--alert-padding);
+    border-radius: var(--alert-radius);
+    border: 1px solid transparent;
+    position: relative;
+  }
+
+  /* Color variants via data-color */
+  .base[data-color="info"] {
+    background: var(--alert-info-bg);
+    border-color: var(--alert-info-border);
+  }
+  .base[data-color="success"] {
+    background: var(--alert-success-bg);
+    border-color: var(--alert-success-border);
+  }
+  .base[data-color="warning"] {
+    background: var(--alert-warning-bg);
+    border-color: var(--alert-warning-border);
+  }
+  .base[data-color="error"] {
+    background: var(--alert-error-bg);
+    border-color: var(--alert-error-border);
+  }
+
+  .icon {
+    display: flex;
+    align-items: flex-start;
+    padding-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .icon > svg {
+    width: 1em;
+    height: 1em;
+    font-size: var(--font-size-md);
+  }
+
+  .base[data-color="info"] .icon {
+    color: var(--alert-info-icon);
+  }
+  .base[data-color="success"] .icon {
+    color: var(--alert-success-icon);
+  }
+  .base[data-color="warning"] .icon {
+    color: var(--alert-warning-icon);
+  }
+  .base[data-color="error"] .icon {
+    color: var(--alert-error-icon);
+  }
+
+  .body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-1);
+  }
+
+  .title {
+    font-size: var(--alert-title-font);
+    font-weight: var(--alert-title-weight);
+    line-height: var(--line-height-tight);
+  }
+
+  .base[data-color="info"] .title {
+    color: var(--alert-info-title);
+  }
+  .base[data-color="success"] .title {
+    color: var(--alert-success-title);
+  }
+  .base[data-color="warning"] .title {
+    color: var(--alert-warning-title);
+  }
+  .base[data-color="error"] .title {
+    color: var(--alert-error-title);
+  }
+
+  .description {
+    font-size: var(--alert-description-font);
+    color: var(--alert-description);
+    line-height: var(--line-height-normal);
+  }
+
+  .close {
+    position: absolute;
+    top: var(--spacing-3);
+    right: var(--spacing-3);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border: none;
+    background: none;
+    color: var(--alert-close-color);
+    cursor: pointer;
+    border-radius: var(--radius-sm);
+    transition: color var(--transition-fast);
+  }
+
+  .close:hover {
+    color: var(--alert-close-color-hover);
+  }
+
+  .close:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--color-bg-primary), 0 0 0 4px var(--color-focus-ring);
+  }
+
+  .close > svg {
+    width: 14px;
+    height: 14px;
+  }
+}

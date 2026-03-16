@@ -1,0 +1,16 @@
+@layer components {
+  .base {
+    background: var(--separator-color);
+    flex-shrink: 0;
+  }
+
+  .horizontal {
+    height: var(--separator-size);
+    width: 100%;
+  }
+
+  .vertical {
+    width: var(--separator-size);
+    height: 100%;
+  }
+}

@@ -1,0 +1,41 @@
+@layer tokens {
+  :root {
+    /* Trigger */
+    --select-trigger-bg-default: var(--color-bg-primary);
+    --select-trigger-bg-hover: var(--color-bg-secondary);
+    --select-trigger-border-default: var(--color-border-strong);
+    --select-trigger-border-focus: var(--color-focus-ring);
+    --select-trigger-text-default: var(--color-text-primary);
+    --select-trigger-text-placeholder: var(--color-text-tertiary);
+
+    /* Content */
+    --select-content-bg: var(--color-bg-primary);
+    --select-content-border: var(--color-border-subtle);
+    --select-content-shadow: var(--shadow-lg);
+
+    /* Item */
+    --select-item-bg-hover: var(--color-bg-secondary);
+    --select-item-bg-focus: var(--color-fn-brand-soft);
+    --select-item-text-default: var(--color-text-primary);
+    --select-item-text-focus: var(--color-fn-brand);
+
+    /* Sizes */
+    --select-size-sm-height: var(--size-sm);
+    --select-size-sm-px: var(--spacing-2);
+    --select-size-sm-font: var(--font-size-sm);
+    --select-size-md-height: var(--size-md);
+    --select-size-md-px: var(--spacing-3);
+    --select-size-md-font: var(--font-size-base);
+    --select-size-lg-height: var(--size-lg);
+    --select-size-lg-px: var(--spacing-4);
+    --select-size-lg-font: var(--font-size-md);
+
+    --select-radius: var(--radius-md);
+    --select-transition: var(--transition-fast);
+    --select-content-radius: var(--radius-md);
+    --select-content-padding: var(--spacing-1);
+    --select-item-radius: var(--radius-sm);
+    --select-item-px: var(--spacing-3);
+    --select-item-py: var(--spacing-2);
+  }
+}

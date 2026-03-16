@@ -1,0 +1,24 @@
+@layer components {
+  .base {
+    display: block;
+    background: var(--skeleton-bg);
+    animation: pulse 1.5s ease-in-out infinite;
+  }
+
+  .rectangle {
+    border-radius: var(--skeleton-radius);
+  }
+
+  .circle {
+    border-radius: var(--radius-full);
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      background: var(--skeleton-bg);
+    }
+    50% {
+      background: var(--skeleton-bg-highlight);
+    }
+  }
+}

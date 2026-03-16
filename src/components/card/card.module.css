@@ -1,0 +1,42 @@
+@layer components {
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+  }
+
+  .header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--card-header-gap);
+    padding: var(--card-header-padding);
+    padding-bottom: 0;
+  }
+
+  .title {
+    font-size: var(--card-title-font);
+    font-weight: var(--card-title-weight);
+    color: var(--card-title-color);
+    line-height: var(--line-height-tight);
+  }
+
+  .description {
+    font-size: var(--card-description-font);
+    color: var(--card-description-color);
+    line-height: var(--line-height-normal);
+  }
+
+  .content {
+    padding: var(--card-content-padding);
+  }
+
+  .footer {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    padding: var(--card-footer-padding);
+    padding-top: 0;
+  }
+}

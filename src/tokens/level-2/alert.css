@@ -1,0 +1,38 @@
+@layer tokens {
+  :root {
+    /* Info (brand) */
+    --alert-info-bg: var(--color-fn-brand-soft);
+    --alert-info-border: var(--color-fn-brand);
+    --alert-info-icon: var(--color-fn-brand);
+    --alert-info-title: var(--color-fn-brand);
+
+    /* Success */
+    --alert-success-bg: var(--color-fn-success-soft);
+    --alert-success-border: var(--color-fn-success);
+    --alert-success-icon: var(--color-fn-success);
+    --alert-success-title: var(--color-fn-success);
+
+    /* Warning */
+    --alert-warning-bg: var(--color-fn-warning-soft);
+    --alert-warning-border: var(--color-fn-warning);
+    --alert-warning-icon: var(--color-fn-warning);
+    --alert-warning-title: var(--color-fn-warning);
+
+    /* Error */
+    --alert-error-bg: var(--color-fn-error-soft);
+    --alert-error-border: var(--color-fn-error);
+    --alert-error-icon: var(--color-fn-error);
+    --alert-error-title: var(--color-fn-error);
+
+    --alert-text: var(--color-text-primary);
+    --alert-description: var(--color-text-secondary);
+    --alert-radius: var(--radius-md);
+    --alert-padding: var(--spacing-4);
+    --alert-gap: var(--spacing-3);
+    --alert-title-font: var(--font-size-base);
+    --alert-title-weight: var(--font-weight-medium);
+    --alert-description-font: var(--font-size-sm);
+    --alert-close-color: var(--color-text-tertiary);
+    --alert-close-color-hover: var(--color-text-primary);
+  }
+}

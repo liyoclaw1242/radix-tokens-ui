@@ -1,0 +1,52 @@
+@layer components {
+  .list {
+    display: flex;
+    border-bottom: 1px solid var(--tabs-list-border);
+  }
+
+  .trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--tabs-trigger-py) var(--tabs-trigger-px);
+    font-size: var(--tabs-trigger-font);
+    font-weight: var(--tabs-trigger-font-weight);
+    color: var(--tabs-trigger-text-default);
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    cursor: pointer;
+    transition: color var(--tabs-transition), border-color var(--tabs-transition);
+    white-space: nowrap;
+    user-select: none;
+  }
+
+  .trigger:hover:not([data-disabled]) {
+    color: var(--tabs-trigger-text-hover);
+  }
+
+  .trigger[data-state="active"] {
+    color: var(--tabs-trigger-text-active);
+    border-bottom-color: var(--tabs-trigger-indicator);
+  }
+
+  .trigger[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  .trigger:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--color-bg-primary), 0 0 0 4px var(--color-focus-ring);
+  }
+
+  .content {
+    padding: var(--tabs-content-padding);
+  }
+
+  .content:focus-visible {
+    outline: none;
+  }
+}

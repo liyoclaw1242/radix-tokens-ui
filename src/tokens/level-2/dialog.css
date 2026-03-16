@@ -1,0 +1,23 @@
+@layer tokens {
+  :root {
+    --dialog-overlay-bg: var(--color-bg-mask);
+
+    --dialog-content-bg: var(--color-bg-primary);
+    --dialog-content-shadow: var(--shadow-xl);
+    --dialog-content-radius: var(--radius-lg);
+    --dialog-content-padding: var(--spacing-6);
+    --dialog-content-width: 480px;
+
+    --dialog-title-font: var(--font-size-lg);
+    --dialog-title-weight: var(--font-weight-semibold);
+    --dialog-title-color: var(--color-text-primary);
+
+    --dialog-description-font: var(--font-size-base);
+    --dialog-description-color: var(--color-text-secondary);
+
+    --dialog-close-color: var(--color-text-tertiary);
+    --dialog-close-color-hover: var(--color-text-primary);
+
+    --dialog-footer-gap: var(--spacing-2);
+  }
+}

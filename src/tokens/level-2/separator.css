@@ -1,0 +1,6 @@
+@layer tokens {
+  :root {
+    --separator-color: var(--color-border-subtle);
+    --separator-size: 1px;
+  }
+}

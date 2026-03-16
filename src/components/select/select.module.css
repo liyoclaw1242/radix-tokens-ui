@@ -1,0 +1,149 @@
+@layer components {
+  .trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-2);
+    border: 1px solid var(--select-trigger-border-default);
+    border-radius: var(--select-radius);
+    background: var(--select-trigger-bg-default);
+    color: var(--select-trigger-text-default);
+    cursor: pointer;
+    transition: background var(--select-transition), border-color var(--select-transition);
+    white-space: nowrap;
+    width: 100%;
+  }
+
+  .trigger:hover:not([data-disabled]) {
+    background: var(--select-trigger-bg-hover);
+  }
+
+  .trigger:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--color-bg-primary), 0 0 0 4px var(--color-focus-ring);
+    border-color: var(--select-trigger-border-focus);
+  }
+
+  .trigger[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  .trigger[data-placeholder] > .value {
+    color: var(--select-trigger-text-placeholder);
+  }
+
+  /* Sizes */
+  .sizeSm {
+    height: var(--select-size-sm-height);
+    padding-inline: var(--select-size-sm-px);
+    font-size: var(--select-size-sm-font);
+  }
+
+  .sizeMd {
+    height: var(--select-size-md-height);
+    padding-inline: var(--select-size-md-px);
+    font-size: var(--select-size-md-font);
+  }
+
+  .sizeLg {
+    height: var(--select-size-lg-height);
+    padding-inline: var(--select-size-lg-px);
+    font-size: var(--select-size-lg-font);
+  }
+
+  .icon {
+    display: flex;
+    align-items: center;
+    color: var(--color-text-tertiary);
+  }
+
+  .icon > svg {
+    width: 1em;
+    height: 1em;
+  }
+
+  /* Content */
+  .content {
+    background: var(--select-content-bg);
+    border: 1px solid var(--select-content-border);
+    border-radius: var(--select-content-radius);
+    box-shadow: var(--select-content-shadow);
+    padding: var(--select-content-padding);
+    overflow: hidden;
+    z-index: var(--z-dropdown);
+  }
+
+  .content[data-state="open"] {
+    animation: selectFadeIn 150ms ease;
+  }
+
+  .content[data-state="closed"] {
+    animation: selectFadeOut 100ms ease;
+  }
+
+  .viewport {
+    padding: var(--select-content-padding);
+  }
+
+  /* Item */
+  .item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    padding: var(--select-item-py) var(--select-item-px);
+    border-radius: var(--select-item-radius);
+    font-size: var(--font-size-base);
+    color: var(--select-item-text-default);
+    cursor: pointer;
+    user-select: none;
+    outline: none;
+    transition: background var(--select-transition);
+  }
+
+  .item[data-highlighted] {
+    background: var(--select-item-bg-focus);
+    color: var(--select-item-text-focus);
+  }
+
+  .item[data-disabled] {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
+  .itemIndicator {
+    display: inline-flex;
+    align-items: center;
+    width: 1em;
+  }
+
+  .itemIndicator > svg {
+    width: 1em;
+    height: 1em;
+  }
+
+  .itemText {
+    flex: 1;
+  }
+
+  @keyframes selectFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes selectFadeOut {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+}
