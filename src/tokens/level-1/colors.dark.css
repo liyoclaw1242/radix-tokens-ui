@@ -1,0 +1,20 @@
+@layer tokens {
+  [data-theme="dark"] {
+    --color-bg-primary: var(--color-neutral-black);
+    --color-bg-secondary: var(--color-neutral-9);
+    --color-bg-tertiary: var(--color-neutral-8);
+    --color-bg-inverse: var(--color-neutral-1);
+    --color-bg-disabled: var(--color-neutral-7);
+    --color-bg-mask: var(--color-black-alpha-70);
+
+    --color-text-primary: var(--color-neutral-1);
+    --color-text-secondary: var(--color-neutral-4);
+    --color-text-tertiary: var(--color-neutral-5);
+    --color-text-disabled: var(--color-neutral-6);
+    --color-text-inverse: var(--color-neutral-10);
+
+    --color-border-subtle: var(--color-neutral-8);
+    --color-border-strong: var(--color-neutral-7);
+    --color-border-disabled: var(--color-neutral-7);
+  }
+}

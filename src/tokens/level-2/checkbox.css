@@ -1,0 +1,15 @@
+@layer tokens {
+  :root {
+    --checkbox-bg-default: var(--color-bg-primary);
+    --checkbox-bg-checked: var(--color-fn-brand);
+    --checkbox-border-default: var(--color-border-strong);
+    --checkbox-border-hover: var(--color-fn-brand);
+    --checkbox-indicator-color: var(--color-neutral-white);
+    --checkbox-size: 16px;
+    --checkbox-radius: var(--radius-xs);
+    --checkbox-transition: var(--transition-fast);
+    --checkbox-label-gap: var(--spacing-2);
+    --checkbox-label-color: var(--color-text-primary);
+    --checkbox-label-font: var(--font-size-base);
+  }
+}

@@ -1,0 +1,58 @@
+@layer components {
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+
+  .textarea {
+    border: 1px solid var(--textarea-border-default);
+    border-radius: var(--textarea-radius);
+    background: var(--textarea-bg-default);
+    color: var(--textarea-text-default);
+    padding: var(--textarea-py) var(--textarea-px);
+    font-size: var(--textarea-font);
+    font-family: inherit;
+    line-height: var(--line-height-normal);
+    resize: vertical;
+    outline: none;
+    transition: border-color var(--textarea-transition), box-shadow var(--textarea-transition);
+    min-height: 80px;
+  }
+
+  .textarea::placeholder {
+    color: var(--textarea-text-placeholder);
+  }
+
+  .textarea:hover:not(:focus):not([data-disabled]) {
+    border-color: var(--textarea-border-hover);
+  }
+
+  .textarea:focus {
+    border-color: var(--textarea-border-focus);
+    box-shadow: 0 0 0 2px var(--color-bg-primary), 0 0 0 4px var(--color-focus-ring);
+  }
+
+  .textarea[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: var(--color-bg-disabled);
+    resize: none;
+  }
+
+  .autoResize {
+    resize: none;
+    overflow: hidden;
+  }
+
+  .count {
+    font-size: var(--font-size-xs);
+    color: var(--textarea-text-count);
+    text-align: right;
+    margin-top: var(--spacing-1);
+  }
+
+  .countOver {
+    color: var(--color-fn-error);
+  }
+}

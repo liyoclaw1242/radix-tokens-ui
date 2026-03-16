@@ -1,0 +1,24 @@
+@layer tokens {
+  :root {
+    --input-bg-default: var(--color-bg-primary);
+    --input-border-default: var(--color-border-strong);
+    --input-border-hover: var(--color-neutral-4);
+    --input-border-focus: var(--color-fn-brand);
+    --input-border-error: var(--color-fn-error);
+    --input-border-success: var(--color-fn-success);
+    --input-text-default: var(--color-text-primary);
+    --input-text-placeholder: var(--color-text-tertiary);
+    --input-radius: var(--radius-md);
+    --input-transition: var(--transition-fast);
+
+    --input-size-sm-height: var(--size-sm);
+    --input-size-sm-px: var(--spacing-2);
+    --input-size-sm-font: var(--font-size-sm);
+    --input-size-md-height: var(--size-md);
+    --input-size-md-px: var(--spacing-3);
+    --input-size-md-font: var(--font-size-base);
+    --input-size-lg-height: var(--size-lg);
+    --input-size-lg-px: var(--spacing-4);
+    --input-size-lg-font: var(--font-size-md);
+  }
+}

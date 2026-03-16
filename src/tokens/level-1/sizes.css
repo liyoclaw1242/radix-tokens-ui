@@ -1,0 +1,8 @@
+@layer tokens {
+  :root {
+    --size-sm: 24px;
+    --size-md: 32px;
+    --size-lg: 40px;
+    --size-xl: 48px;
+  }
+}

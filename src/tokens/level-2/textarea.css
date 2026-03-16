@@ -1,0 +1,16 @@
+@layer tokens {
+  :root {
+    --textarea-bg-default: var(--color-bg-primary);
+    --textarea-border-default: var(--color-border-strong);
+    --textarea-border-hover: var(--color-neutral-4);
+    --textarea-border-focus: var(--color-fn-brand);
+    --textarea-text-default: var(--color-text-primary);
+    --textarea-text-placeholder: var(--color-text-tertiary);
+    --textarea-text-count: var(--color-text-tertiary);
+    --textarea-radius: var(--radius-md);
+    --textarea-px: var(--spacing-3);
+    --textarea-py: var(--spacing-2);
+    --textarea-font: var(--font-size-base);
+    --textarea-transition: var(--transition-fast);
+  }
+}

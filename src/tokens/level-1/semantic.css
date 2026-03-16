@@ -1,0 +1,54 @@
+@layer tokens {
+  :root {
+    /* Background */
+    --color-bg-primary: var(--color-neutral-white);
+    --color-bg-secondary: var(--color-neutral-1);
+    --color-bg-tertiary: var(--color-neutral-1);
+    --color-bg-inverse: var(--color-neutral-10);
+    --color-bg-disabled: var(--color-neutral-2);
+    --color-bg-mask: var(--color-black-alpha-70);
+
+    /* Text */
+    --color-text-primary: var(--color-neutral-10);
+    --color-text-secondary: var(--color-neutral-6);
+    --color-text-tertiary: var(--color-neutral-5);
+    --color-text-disabled: var(--color-neutral-4);
+    --color-text-inverse: var(--color-neutral-1);
+
+    /* Border */
+    --color-border-subtle: var(--color-neutral-2);
+    --color-border-strong: var(--color-neutral-3);
+    --color-border-disabled: var(--color-neutral-3);
+
+    /* Focus */
+    --color-focus-ring: var(--color-brand-6);
+
+    /* Functional — Brand */
+    --color-fn-brand: var(--color-brand-6);
+    --color-fn-brand-hover: var(--color-brand-5);
+    --color-fn-brand-active: var(--color-brand-7);
+    --color-fn-brand-disabled: var(--color-brand-3);
+    --color-fn-brand-soft: var(--color-brand-1);
+
+    /* Functional — Success */
+    --color-fn-success: var(--color-green-6);
+    --color-fn-success-hover: var(--color-green-5);
+    --color-fn-success-active: var(--color-green-7);
+    --color-fn-success-disabled: var(--color-green-3);
+    --color-fn-success-soft: var(--color-green-1);
+
+    /* Functional — Error */
+    --color-fn-error: var(--color-red-6);
+    --color-fn-error-hover: var(--color-red-5);
+    --color-fn-error-active: var(--color-red-7);
+    --color-fn-error-disabled: var(--color-red-3);
+    --color-fn-error-soft: var(--color-red-1);
+
+    /* Functional — Warning */
+    --color-fn-warning: var(--color-orange-6);
+    --color-fn-warning-hover: var(--color-orange-5);
+    --color-fn-warning-active: var(--color-orange-7);
+    --color-fn-warning-disabled: var(--color-orange-3);
+    --color-fn-warning-soft: var(--color-orange-1);
+  }
+}

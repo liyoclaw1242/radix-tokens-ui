@@ -1,0 +1,16 @@
+@layer tokens {
+  :root {
+    --switch-bg-off: var(--color-neutral-4);
+    --switch-bg-on: var(--color-fn-brand);
+    --switch-thumb-bg: var(--color-neutral-white);
+    --switch-width: 36px;
+    --switch-height: 20px;
+    --switch-thumb-size: 16px;
+    --switch-thumb-offset: 2px;
+    --switch-radius: var(--radius-full);
+    --switch-transition: var(--transition-fast);
+    --switch-label-gap: var(--spacing-2);
+    --switch-label-color: var(--color-text-primary);
+    --switch-label-font: var(--font-size-base);
+  }
+}

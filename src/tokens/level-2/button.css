@@ -1,0 +1,35 @@
+@layer tokens {
+  :root {
+    /* Solid variant */
+    --button-solid-bg-default: var(--color-fn-brand);
+    --button-solid-bg-hover: var(--color-fn-brand-hover);
+    --button-solid-bg-active: var(--color-fn-brand-active);
+    --button-solid-text-default: var(--color-neutral-white);
+
+    /* Outline variant */
+    --button-outline-bg-default: transparent;
+    --button-outline-bg-hover: var(--color-fn-brand-soft);
+    --button-outline-border-default: var(--color-fn-brand);
+    --button-outline-text-default: var(--color-fn-brand);
+
+    /* Ghost variant */
+    --button-ghost-bg-default: transparent;
+    --button-ghost-bg-hover: var(--color-bg-secondary);
+    --button-ghost-text-default: var(--color-text-primary);
+
+    /* Sizes */
+    --button-size-sm-height: var(--size-sm);
+    --button-size-sm-px: var(--spacing-2);
+    --button-size-sm-font: var(--font-size-sm);
+    --button-size-md-height: var(--size-md);
+    --button-size-md-px: var(--spacing-4);
+    --button-size-md-font: var(--font-size-base);
+    --button-size-lg-height: var(--size-lg);
+    --button-size-lg-px: var(--spacing-5);
+    --button-size-lg-font: var(--font-size-md);
+
+    --button-radius: var(--radius-md);
+    --button-font-weight: var(--font-weight-medium);
+    --button-transition: var(--transition-fast);
+  }
+}

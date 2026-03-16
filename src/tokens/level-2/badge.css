@@ -1,0 +1,39 @@
+@layer tokens {
+  :root {
+    /* Solid — Brand */
+    --badge-solid-brand-bg: var(--color-fn-brand);
+    --badge-solid-brand-text: var(--color-neutral-white);
+    --badge-solid-success-bg: var(--color-fn-success);
+    --badge-solid-success-text: var(--color-neutral-white);
+    --badge-solid-error-bg: var(--color-fn-error);
+    --badge-solid-error-text: var(--color-neutral-white);
+    --badge-solid-warning-bg: var(--color-fn-warning);
+    --badge-solid-warning-text: var(--color-neutral-white);
+
+    /* Subtle */
+    --badge-subtle-brand-bg: var(--color-fn-brand-soft);
+    --badge-subtle-brand-text: var(--color-fn-brand);
+    --badge-subtle-success-bg: var(--color-fn-success-soft);
+    --badge-subtle-success-text: var(--color-fn-success);
+    --badge-subtle-error-bg: var(--color-fn-error-soft);
+    --badge-subtle-error-text: var(--color-fn-error);
+    --badge-subtle-warning-bg: var(--color-fn-warning-soft);
+    --badge-subtle-warning-text: var(--color-fn-warning);
+
+    /* Outline */
+    --badge-outline-brand-border: var(--color-fn-brand);
+    --badge-outline-brand-text: var(--color-fn-brand);
+    --badge-outline-success-border: var(--color-fn-success);
+    --badge-outline-success-text: var(--color-fn-success);
+    --badge-outline-error-border: var(--color-fn-error);
+    --badge-outline-error-text: var(--color-fn-error);
+    --badge-outline-warning-border: var(--color-fn-warning);
+    --badge-outline-warning-text: var(--color-fn-warning);
+
+    --badge-radius: var(--radius-full);
+    --badge-px: var(--spacing-2);
+    --badge-py: 2px;
+    --badge-font: var(--font-size-xs);
+    --badge-font-weight: var(--font-weight-medium);
+  }
+}

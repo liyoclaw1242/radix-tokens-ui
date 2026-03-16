@@ -1,0 +1,7 @@
+@layer tokens {
+  :root {
+    --transition-fast: 150ms ease;
+    --transition-normal: 200ms ease;
+    --transition-slow: 300ms cubic-bezier(0.645, 0.045, 0.355, 1);
+  }
+}

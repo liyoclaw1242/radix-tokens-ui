@@ -1,0 +1,17 @@
+@layer tokens {
+  :root {
+    --avatar-bg-fallback: var(--color-fn-brand-soft);
+    --avatar-text-fallback: var(--color-fn-brand);
+    --avatar-border-color: var(--color-border-subtle);
+    --avatar-radius: var(--radius-full);
+
+    --avatar-size-sm: var(--size-sm);
+    --avatar-size-sm-font: var(--font-size-xs);
+    --avatar-size-md: var(--size-md);
+    --avatar-size-md-font: var(--font-size-sm);
+    --avatar-size-lg: var(--size-lg);
+    --avatar-size-lg-font: var(--font-size-base);
+    --avatar-size-xl: var(--size-xl);
+    --avatar-size-xl-font: var(--font-size-md);
+  }
+}

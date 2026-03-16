@@ -1,0 +1,60 @@
+@layer components {
+  .wrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--checkbox-label-gap);
+  }
+
+  .root {
+    all: unset;
+    width: var(--checkbox-size);
+    height: var(--checkbox-size);
+    border: 1px solid var(--checkbox-border-default);
+    border-radius: var(--checkbox-radius);
+    background: var(--checkbox-bg-default);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background var(--checkbox-transition), border-color var(--checkbox-transition);
+    flex-shrink: 0;
+  }
+
+  .root:hover:not([data-disabled]) {
+    border-color: var(--checkbox-border-hover);
+  }
+
+  .root:focus-visible {
+    box-shadow: 0 0 0 2px var(--color-bg-primary), 0 0 0 4px var(--color-focus-ring);
+  }
+
+  .root[data-state="checked"],
+  .root[data-state="indeterminate"] {
+    background: var(--checkbox-bg-checked);
+    border-color: var(--checkbox-bg-checked);
+  }
+
+  .root[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .indicator {
+    color: var(--checkbox-indicator-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .label {
+    font-size: var(--checkbox-label-font);
+    color: var(--checkbox-label-color);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .label[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

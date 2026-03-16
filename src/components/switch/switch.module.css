@@ -1,0 +1,58 @@
+@layer components {
+  .wrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--switch-label-gap);
+  }
+
+  .root {
+    all: unset;
+    width: var(--switch-width);
+    height: var(--switch-height);
+    background: var(--switch-bg-off);
+    border-radius: var(--switch-radius);
+    position: relative;
+    cursor: pointer;
+    transition: background var(--switch-transition);
+    flex-shrink: 0;
+  }
+
+  .root:focus-visible {
+    box-shadow: 0 0 0 2px var(--color-bg-primary), 0 0 0 4px var(--color-focus-ring);
+  }
+
+  .root[data-state="checked"] {
+    background: var(--switch-bg-on);
+  }
+
+  .root[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .thumb {
+    display: block;
+    width: var(--switch-thumb-size);
+    height: var(--switch-thumb-size);
+    background: var(--switch-thumb-bg);
+    border-radius: var(--radius-full);
+    transition: transform var(--switch-transition);
+    transform: translateX(var(--switch-thumb-offset));
+  }
+
+  .thumb[data-state="checked"] {
+    transform: translateX(calc(var(--switch-width) - var(--switch-thumb-size) - var(--switch-thumb-offset)));
+  }
+
+  .label {
+    font-size: var(--switch-label-font);
+    color: var(--switch-label-color);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .label[data-disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

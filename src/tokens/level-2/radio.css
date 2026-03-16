@@ -1,0 +1,16 @@
+@layer tokens {
+  :root {
+    --radio-bg-default: var(--color-bg-primary);
+    --radio-bg-checked: var(--color-fn-brand);
+    --radio-border-default: var(--color-border-strong);
+    --radio-border-hover: var(--color-fn-brand);
+    --radio-indicator-color: var(--color-neutral-white);
+    --radio-size: 16px;
+    --radio-indicator-size: 6px;
+    --radio-transition: var(--transition-fast);
+    --radio-label-gap: var(--spacing-2);
+    --radio-item-gap: var(--spacing-3);
+    --radio-label-color: var(--color-text-primary);
+    --radio-label-font: var(--font-size-base);
+  }
+}

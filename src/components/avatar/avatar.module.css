@@ -1,0 +1,53 @@
+@layer components {
+  .base {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--avatar-radius);
+    overflow: hidden;
+    flex-shrink: 0;
+    user-select: none;
+  }
+
+  .image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .fallback {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--avatar-bg-fallback);
+    color: var(--avatar-text-fallback);
+    font-weight: var(--font-weight-medium);
+  }
+
+  /* Sizes */
+  .sizeSm {
+    width: var(--avatar-size-sm);
+    height: var(--avatar-size-sm);
+    font-size: var(--avatar-size-sm-font);
+  }
+
+  .sizeMd {
+    width: var(--avatar-size-md);
+    height: var(--avatar-size-md);
+    font-size: var(--avatar-size-md-font);
+  }
+
+  .sizeLg {
+    width: var(--avatar-size-lg);
+    height: var(--avatar-size-lg);
+    font-size: var(--avatar-size-lg-font);
+  }
+
+  .sizeXl {
+    width: var(--avatar-size-xl);
+    height: var(--avatar-size-xl);
+    font-size: var(--avatar-size-xl-font);
+  }
+}
