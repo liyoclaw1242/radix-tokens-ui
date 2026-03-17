@@ -1,3 +1,4 @@
+import React, { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { Textarea } from "./textarea";
 
@@ -23,7 +24,18 @@ export const AutoResize: Story = {
 };
 
 export const WithCount: Story = {
-  args: { placeholder: "Max 100 chars", maxLength: 100, showCount: true },
+  render: () => {
+    const [value, setValue] = useState("");
+    return (
+      <Textarea
+        placeholder="Max 100 chars"
+        maxLength={100}
+        showCount
+        value={value}
+        onChange={(e) => setValue(e.target.value)}
+      />
+    );
+  },
 };
 
 export const States: Story = {

@@ -1,3 +1,4 @@
+import React, { useEffect } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from "./select";
 
@@ -55,11 +56,22 @@ export const Disabled: Story = {
 };
 
 export const DarkMode: Story = {
-  render: () => (
-    <div data-theme="dark" style={{ background: "#070808", padding: 24 }}>
-      <SelectDemo />
-    </div>
-  ),
+  decorators: [
+    (Story) => {
+      useEffect(() => {
+        document.documentElement.setAttribute("data-theme", "dark");
+        return () => {
+          document.documentElement.setAttribute("data-theme", "light");
+        };
+      }, []);
+      return (
+        <div style={{ background: "#070808", padding: 24 }}>
+          <Story />
+        </div>
+      );
+    },
+  ],
+  render: () => <SelectDemo />,
 };
 
 export const Playground: Story = {

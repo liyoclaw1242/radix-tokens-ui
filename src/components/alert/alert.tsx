@@ -1,16 +1,9 @@
 import React from "react";
-import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 import styles from "./alert.module.css";
 
-const alertVariants = cva(styles.base, {
-  variants: {},
-  defaultVariants: {},
-});
-
 export interface AlertProps
-  extends Omit<React.HTMLAttributes<HTMLDivElement>, "title">,
-    VariantProps<typeof alertVariants> {
+  extends Omit<React.HTMLAttributes<HTMLDivElement>, "title"> {
   color?: "info" | "success" | "warning" | "error";
   icon?: React.ReactNode;
   title?: React.ReactNode;
@@ -21,7 +14,7 @@ export interface AlertProps
 const Alert = React.forwardRef<HTMLDivElement, AlertProps>(
   ({ className, color = "info", icon, title, description, onClose, children, ...props }, ref) => (
     <div
-      className={cn(alertVariants(), className)}
+      className={cn(styles.base, className)}
       ref={ref}
       role="alert"
       data-color={color}
@@ -45,4 +38,4 @@ const Alert = React.forwardRef<HTMLDivElement, AlertProps>(
 );
 Alert.displayName = "Alert";
 
-export { Alert, alertVariants };
+export { Alert };

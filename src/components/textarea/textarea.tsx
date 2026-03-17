@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useRef } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import styles from "./textarea.module.css";
 
@@ -12,6 +12,26 @@ export interface TextareaProps
 export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
   ({ className, autoResize = false, maxLength, showCount = false, disabled, value, onChange, ...props }, ref) => {
     const internalRef = useRef<HTMLTextAreaElement | null>(null);
+
+    // Track character count internally to support both controlled and uncontrolled modes
+    const [currentLength, setCurrentLength] = useState<number>(() => {
+      if (typeof value === "string") return value.length;
+      return 0;
+    });
+
+    // Keep count in sync when controlled value changes
+    useEffect(() => {
+      if (typeof value === "string") {
+        setCurrentLength(value.length);
+      }
+    }, [value]);
+
+    // Initialize count from DOM for uncontrolled mode
+    useEffect(() => {
+      if (typeof value === "undefined" && internalRef.current) {
+        setCurrentLength(internalRef.current.value.length);
+      }
+    }, []);
 
     const setRefs = useCallback(
       (node: HTMLTextAreaElement | null) => {
@@ -35,11 +55,10 @@ export const Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(
     }, [adjustHeight, value]);
 
     const handleChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
+      setCurrentLength(e.target.value.length);
       onChange?.(e);
       adjustHeight();
     };
-
-    const currentLength = typeof value === "string" ? value.length : 0;
 
     return (
       <div className={styles.wrapper}>

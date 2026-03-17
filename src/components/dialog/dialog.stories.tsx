@@ -1,3 +1,4 @@
+import React, { useEffect } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import {
   Dialog,
@@ -62,21 +63,34 @@ export const LongContent: Story = {
 };
 
 export const DarkMode: Story = {
+  decorators: [
+    (Story) => {
+      useEffect(() => {
+        document.documentElement.setAttribute("data-theme", "dark");
+        return () => {
+          document.documentElement.setAttribute("data-theme", "light");
+        };
+      }, []);
+      return (
+        <div style={{ background: "#070808", padding: 24 }}>
+          <Story />
+        </div>
+      );
+    },
+  ],
   render: () => (
-    <div data-theme="dark" style={{ background: "#070808", padding: 24 }}>
-      <Dialog>
-        <DialogTrigger asChild>
-          <button style={{ color: "#f4f5f7" }}>Open Dark Dialog</button>
-        </DialogTrigger>
-        <DialogContent>
-          <DialogHeader>
-            <DialogTitle>Dark Dialog</DialogTitle>
-            <DialogDescription>Dark mode dialog via token cascade.</DialogDescription>
-          </DialogHeader>
-          <p>Content in dark mode.</p>
-        </DialogContent>
-      </Dialog>
-    </div>
+    <Dialog>
+      <DialogTrigger asChild>
+        <button style={{ color: "#f4f5f7" }}>Open Dark Dialog</button>
+      </DialogTrigger>
+      <DialogContent>
+        <DialogHeader>
+          <DialogTitle>Dark Dialog</DialogTitle>
+          <DialogDescription>Dark mode dialog via token cascade.</DialogDescription>
+        </DialogHeader>
+        <p>Content in dark mode.</p>
+      </DialogContent>
+    </Dialog>
   ),
 };
 

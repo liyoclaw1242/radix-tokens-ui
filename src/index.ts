@@ -71,7 +71,7 @@ export {
 } from "./components/tabs/tabs";
 export { Separator, type SeparatorProps, separatorVariants } from "./components/separator/separator";
 export { Skeleton, type SkeletonProps, skeletonVariants } from "./components/skeleton/skeleton";
-export { Alert, type AlertProps, alertVariants } from "./components/alert/alert";
+export { Alert, type AlertProps } from "./components/alert/alert";
 
 // Hooks
 export { useTheme } from "./hooks/useTheme";

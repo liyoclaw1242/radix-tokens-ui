@@ -1,3 +1,4 @@
+import React, { useEffect } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { TooltipProvider, Tooltip, TooltipTrigger, TooltipContent } from "./tooltip";
 
@@ -42,15 +43,28 @@ export const Placements: Story = {
 };
 
 export const DarkMode: Story = {
+  decorators: [
+    (Story) => {
+      useEffect(() => {
+        document.documentElement.setAttribute("data-theme", "dark");
+        return () => {
+          document.documentElement.setAttribute("data-theme", "light");
+        };
+      }, []);
+      return (
+        <div style={{ background: "#070808", padding: 80 }}>
+          <Story />
+        </div>
+      );
+    },
+  ],
   render: () => (
-    <div data-theme="dark" style={{ background: "#070808", padding: 80 }}>
-      <Tooltip>
-        <TooltipTrigger asChild>
-          <button style={{ color: "#f4f5f7" }}>Dark tooltip</button>
-        </TooltipTrigger>
-        <TooltipContent>Tooltip in dark mode</TooltipContent>
-      </Tooltip>
-    </div>
+    <Tooltip>
+      <TooltipTrigger asChild>
+        <button style={{ color: "#f4f5f7" }}>Dark tooltip</button>
+      </TooltipTrigger>
+      <TooltipContent>Tooltip in dark mode</TooltipContent>
+    </Tooltip>
   ),
 };
 
